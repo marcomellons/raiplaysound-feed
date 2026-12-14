@@ -23,6 +23,14 @@ const podcasts = [
     path: "programmi/gr2"
   },
   {
+    title: "La pennicanza",
+    path: "programmi/lapennicanza"
+  },
+  {
+    title: "Caterpillar",
+    path: "programmi/radio2caterpillar"
+  },
+  {
     title: "GR Friuli Venezia Giulia",
     path: "programmi/grfriuliveneziagiulia"
   },
