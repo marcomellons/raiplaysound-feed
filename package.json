@@ -5,13 +5,13 @@
   "keywords": [
     "rss"
   ],
-  "homepage": "https://github.com/giuliomagnifico/raiplaysound-feed#readme",
+  "homepage": "https://github.com/marcomellons/raiplaysound-feed#readme",
   "bugs": {
-    "url": "https://github.com/giuliomagnifico/raiplaysound-feed/issues"
+    "url": "https://github.com/marcomellons/raiplaysound-feed/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/giuliomagnifico/raiplaysound-feed.git"
+    "url": "git+https://github.com/marcomellons/raiplaysound-feed.git"
   },
   "license": "GPL-3.0-or-later",
   "author": "frammenti",
