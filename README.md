@@ -10,6 +10,7 @@ Questo repository genera dei feed RSS per i programmi di RaiPlay Sound, e sono g
 | America7 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/america7.xml |
 | Battiti | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/battiti.xml |
 | Body and soul | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/bodyandsoul.xml |
+| Caterpillar | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/radio2caterpillar.xml |
 | Detectives - Casi risolti e irrisolti | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/detectives-casirisoltieirrisolti.xml |
 | Eta Beta | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/etabeta.xml |
 | Giro del Mondo in una Coppa | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/girodelmondoinunacoppa.xml |
@@ -24,6 +25,7 @@ Questo repository genera dei feed RSS per i programmi di RaiPlay Sound, e sono g
 | L'edicola di Radio1 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/ledicoladiradio1.xml |
 | L'idealista | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lidealista.xml |
 | La musica tra le righe | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lamusicatralerighe.xml |
+| La pennicanza | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lapennicanza.xml |
 | Lezioni di musica | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lezionidimusica.xml |
 | Lillo e Greg 610 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lilloegreg610.xml |
 | Number Stations - Le radio delle spie | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/numberstations-leradiodellespie.xml |
