@@ -22,14 +22,21 @@ const podcasts = [
     title: "GR2",
     path: "programmi/gr2"
   },
+
   {
-    title: "GR Friuli Venezia Giulia",
-    path: "programmi/grfriuliveneziagiulia"
+    title: "La pennicanza",
+    path: "programmi/lapennicanza"
   },
   {
-    title: "GR Sicilia",
-    path: "programmi/grsicilia"
+    title: "Era ora",
+    path: "programmi/eraora"
   },
+  {
+    title: "Caterpillar",
+    path: "programmi/radio2caterpillar"
+  },
+  
+  
   {
     title: "Radio anch'io",
     path: "programmi/radioanchio"
@@ -119,10 +126,7 @@ const podcasts = [
     title: "Sei gradi",
     path: "programmi/seigradi"
   },
-   {
-    title: "GR Puglia",
-    path: "programmi/grpuglia"
-  },
+   
   {
     title: "Primo movimento",
     path: "programmi/primomovimento"
