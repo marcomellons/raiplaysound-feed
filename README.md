@@ -7,53 +7,53 @@ Questo repository genera dei feed RSS per i programmi di RaiPlay Sound, e sono g
 
 | Programma | Feed RSS |
 |----------|----------|
-| America7 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/america7.xml |
-| Battiti | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/battiti.xml |
-| Body and soul | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/bodyandsoul.xml |
-| Detectives - Casi risolti e irrisolti | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/detectives-casirisoltieirrisolti.xml |
-| Eta Beta | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/etabeta.xml |
-| Giro del Mondo in una Coppa | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/girodelmondoinunacoppa.xml |
-| GR Friuli Venezia Giulia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/grfriuliveneziagiulia.xml |
-| GR Puglia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/grpuglia.xml |
-| GR Sicilia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/grsicilia.xml |
-| GR1 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/gr1.xml |
-| GR2 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/gr2.xml |
-| GR3 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/gr3.xml |
-| Il ritorno. Afghanistan, cinque anni dopo | https://giuliomagnifico.github.io/raiplaysound-feed/rss//programmi/ilritornoafghanistancinqueannidopo.xml |
-| Israele anno zero | https://giuliomagnifico.github.io/raiplaysound-feed/rss//programmi/israeleannozero.xml |
-| L'edicola di Radio1 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/ledicoladiradio1.xml |
-| L'idealista | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lidealista.xml |
-| La musica tra le righe | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lamusicatralerighe.xml |
-| Lezioni di musica | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lezionidimusica.xml |
-| Lillo e Greg 610 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lilloegreg610.xml |
-| Number Stations - Le radio delle spie | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/numberstations-leradiodellespie.xml |
-| Pillole di Eta Beta | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/pilloledietabeta.xml |
-| Prima Pagina | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/primapagina.xml |
-| Primo movimento | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/primomovimento.xml |
-| Radio anch'io | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/radioanchio.xml |
-| Radio3 Mondo | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/radio3mondo.xml |
-| Radio3 Scienza | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/radio3scienza.xml |
-| Revolution | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/revolution.xml |
-| Riverberi | https://giuliomagnifico.github.io/raiplaysound-feed/rss//programmi/riverberi.xml |
-| Sancho | https://giuliomagnifico.github.io/raiplaysound-feed/rss//programmi/sancho.xml |
-| Sei gradi | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/seigradi.xml |
-| Tra poco in edicola | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/trapocoinedicola.xml |
-| Tre soldi | https://giuliomagnifico.github.io/raiplaysound-feed/rss//programmi/tresoldi.xml |
-| Trenta minuti | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/radio3trentaminuti.xml |
-| Tutta la città ne parla | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/tuttalacittaneparla.xml |
-| Un giorno da pecora | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/ungiornodapecora.xml |
-| Wikiradio. Le voci della storia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/wikiradiolevocidellastoria.xml |
-| Zapping | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/zapping.xml |
+| America7 | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/america7.xml |
+| Battiti | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/battiti.xml |
+| Body and soul | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/bodyandsoul.xml |
+| Caterpillar | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/radio2caterpillar.xml |
+| Detectives - Casi risolti e irrisolti | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/detectives-casirisoltieirrisolti.xml |
+| Era ora | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/eraora.xml |
+| Eta Beta | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/etabeta.xml |
+| Giro del Mondo in una Coppa | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/girodelmondoinunacoppa.xml |
+| GR1 | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/gr1.xml |
+| GR2 | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/gr2.xml |
+| GR3 | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/gr3.xml |
+| Il ritorno. Afghanistan, cinque anni dopo | https://marcomellons.github.io/raiplaysound-feed/rss//programmi/ilritornoafghanistancinqueannidopo.xml |
+| Israele anno zero | https://marcomellons.github.io/raiplaysound-feed/rss//programmi/israeleannozero.xml |
+| L'edicola di Radio1 | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/ledicoladiradio1.xml |
+| L'idealista | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/lidealista.xml |
+| La musica tra le righe | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/lamusicatralerighe.xml |
+| La pennicanza | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/lapennicanza.xml |
+| Lezioni di musica | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/lezionidimusica.xml |
+| Lillo e Greg 610 | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/lilloegreg610.xml |
+| Number Stations - Le radio delle spie | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/numberstations-leradiodellespie.xml |
+| Pillole di Eta Beta | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/pilloledietabeta.xml |
+| Prima Pagina | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/primapagina.xml |
+| Primo movimento | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/primomovimento.xml |
+| Radio anch'io | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/radioanchio.xml |
+| Radio3 Mondo | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/radio3mondo.xml |
+| Radio3 Scienza | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/radio3scienza.xml |
+| Revolution | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/revolution.xml |
+| Riverberi | https://marcomellons.github.io/raiplaysound-feed/rss//programmi/riverberi.xml |
+| Sancho | https://marcomellons.github.io/raiplaysound-feed/rss//programmi/sancho.xml |
+| Sei gradi | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/seigradi.xml |
+| Tra poco in edicola | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/trapocoinedicola.xml |
+| Tre soldi | https://marcomellons.github.io/raiplaysound-feed/rss//programmi/tresoldi.xml |
+| Trenta minuti | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/radio3trentaminuti.xml |
+| Tutta la città ne parla | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/tuttalacittaneparla.xml |
+| Un giorno da pecora | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/ungiornodapecora.xml |
+| Wikiradio. Le voci della storia | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/wikiradiolevocidellastoria.xml |
+| Zapping | https://marcomellons.github.io/raiplaysound-feed/rss/programmi/zapping.xml |
 
 ## Audiolibri
 
 | Audiolibro | Feed RSS |
 |------------|----------|
-| Arancia meccanica | https://giuliomagnifico.github.io/raiplaysound-feed/rss/audiolibri/aranciameccanica.xml |
-| Cuore di tenebra | https://giuliomagnifico.github.io/raiplaysound-feed/rss/audiolibri/cuoreditenebra.xml |
-| Il grande Gatsby | https://giuliomagnifico.github.io/raiplaysound-feed/rss/audiolibri/ilgrandegatsby.xml |
-| Racconti di Italo Calvino | https://giuliomagnifico.github.io/raiplaysound-feed/rss/audiolibri/raccontidiitalocalvino.xml |
-| Ventimila leghe sotto i mari | https://giuliomagnifico.github.io/raiplaysound-feed/rss/audiolibri/ventimilaleghesottoimari.xml |
+| Arancia meccanica | https://marcomellons.github.io/raiplaysound-feed/rss/audiolibri/aranciameccanica.xml |
+| Cuore di tenebra | https://marcomellons.github.io/raiplaysound-feed/rss/audiolibri/cuoreditenebra.xml |
+| Il grande Gatsby | https://marcomellons.github.io/raiplaysound-feed/rss/audiolibri/ilgrandegatsby.xml |
+| Racconti di Italo Calvino | https://marcomellons.github.io/raiplaysound-feed/rss/audiolibri/raccontidiitalocalvino.xml |
+| Ventimila leghe sotto i mari | https://marcomellons.github.io/raiplaysound-feed/rss/audiolibri/ventimilaleghesottoimari.xml |
 
 ## Abbonarsi o aggiungere un feed
 
